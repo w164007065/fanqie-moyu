@@ -1,0 +1,29 @@
+{
+  "pos": null,
+  "lines": 5,
+  "scroll_notches": 3,
+  "move_step": 20,
+  "paper": null,
+  "text_top": null,
+  "pitch": null,
+  "edge_l": 0,
+  "edge_r": 0,
+  "original": null,
+  "start_at_original": true,
+  "hotkeys": {
+    "boss": "`",
+    "next": "ctrl+e",
+    "prev": "ctrl+q",
+    "micro_next": "ctrl+alt+pagedown",
+    "micro_prev": "ctrl+alt+pageup",
+    "move_up": "ctrl+alt+up",
+    "move_down": "ctrl+alt+down",
+    "move_left": "ctrl+alt+left",
+    "move_right": "ctrl+alt+right",
+    "lines_up": "ctrl+alt+shift+up",
+    "lines_down": "ctrl+alt+shift+down",
+    "detect": "ctrl+alt+d",
+    "toggle_moyu": "ctrl+alt+m",
+    "exit": "ctrl+alt+q"
+  }
+}
