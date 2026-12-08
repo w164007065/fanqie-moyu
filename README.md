@@ -61,7 +61,7 @@
 ### 方式 A：源码运行
 
 ```bash
-git clone https://github.com/<your-name>/fanqie-moyu.git
+git clone https://github.com/w164007065/fanqie-moyu.git
 cd fanqie-moyu
 pip install -r requirements.txt
 ```
